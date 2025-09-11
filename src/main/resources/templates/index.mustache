@@ -4,7 +4,7 @@
 <div class="col-md-12">
     <div class="row">
         <div class="col-md-6">
-            <a href="/posts/save" role="button" class="btn btn-primary">글 등록</a>
+            <a href="/robots/save" role="button" class="btn btn-primary">로봇 등록</a>
             {{#userName}}
                 Logged in as: <span id="user">{{userName}}</span>
                 <a href="/logout" class="btn btn-info active" role="button">Logout</a>
@@ -23,23 +23,23 @@
 <table class="table table-horizontal table-bordered">
     <thead class="thead-strong">
     <tr>
-        <th>게시글번호</th>
-        <th>제목</th>
-        <th>작성자</th>
-        <th>최종수정일</th>
+        <th>로봇 ID</th>
+        <th>이름</th>
+        <th>소유자</th>
+        <th>상태</th>
     </tr>
     </thead>
 <tbody id="tbody">
-<!-- posts라는 Lists를 순회합니다. -->
-{{#posts}}
+<!-- robots 이라는 Lists를 순회합니다. -->
+{{#robots}}
     <tr>
         <!-- list에서 뽑아낸 객체의 필드를 사용합니다. -->
         <td>{{id}}</td>
-        <td><a href="/posts/update/{{id}}">{{title}}</a></td>
-        <td>{{author}}</td>
-        <td>{{modifiedDate}}</td>
+        <td><a href="/robots/update/{{id}}">{{name}}</a></td>
+        <td>{{owner}}</td>
+        <td>{{status}}</td>
     </tr>
-{{/posts}}
+{{/robots}}
 </tbody>
 </table>
 </div>

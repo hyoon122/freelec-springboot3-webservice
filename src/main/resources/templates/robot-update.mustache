@@ -1,0 +1,39 @@
+{{>layout/header}}
+
+<h1>로봇 수정</h1>
+
+<div class="col-md-12">
+    <div class="col-md-6">
+        <form>
+            <div class="form-group">
+                <label for="id">로봇 번호</label>
+                <input type="text" class="form-control" id="id" value="{{robot.id}}" readonly>
+            </div>
+            <div class="form-group">
+                <label for="name">로봇 이름</label>
+                <input type="text" class="form-control" id="name" value="{{robot.name}}">
+            </div>
+            <div class="form-group">
+                <label for="model">모델</label>
+                <input type="text" class="form-control" id="model" value="{{robot.model}}">
+            </div>
+            <div class="form-group">
+                <label for="status">상태</label>
+                <input type="text" class="form-control" id="status" value="{{robot.status}}">
+            </div>
+            <div class="form-group">
+                <label for="location">위치</label>
+                <input type="text" class="form-control" id="location" value="{{robot.location}}">
+            </div>
+            <div class="form-group">
+                <label for="owner">소유자</label>
+                <input type="text" class="form-control" id="owner" value="{{robot.owner}}" readonly>
+            </div>
+        </form>
+        <a href="/" role="button" class="btn btn-secondary">취소</a>
+        <button type="button" class="btn btn-primary" id="btn-update">수정 완료</button>
+        <button type="button" class="btn btn-danger" id="btn-delete">삭제</button>
+    </div>
+</div>
+
+{{>layout/footer}}
