@@ -17,11 +17,12 @@ import jakarta.persistence.Table;
 @Getter
 @NoArgsConstructor
 @Entity
-@Table(name = "users")  // 테이블 명을 users로 변경
+@Table(name = "users") // 테이블 명을 user로 변경
 public class User extends BaseTimeEntity {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
     @Column(nullable = false)
     private String name;
@@ -32,7 +33,7 @@ public class User extends BaseTimeEntity {
     @Column
     private String picture;
 
-    @Enumerated(EnumType.STRING) // ①
+    @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private Role role;
 
@@ -51,5 +52,7 @@ public class User extends BaseTimeEntity {
         return this;
     }
 
-    public String getRoleKey() { return this.role.getKey(); }
+    public String getRoleKey() {
+        return this.role.getKey();
+    }
 }

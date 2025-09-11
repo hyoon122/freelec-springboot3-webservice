@@ -12,4 +12,8 @@ build/
 Thumbs.db
 
 # Oauth
-application-oauth.properties
+#application-oauth.properties
+
+# OS
+.DS_Store
+Thumbs.db
